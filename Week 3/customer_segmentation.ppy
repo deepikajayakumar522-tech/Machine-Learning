@@ -1,0 +1,8 @@
+# Select required columns
+X = df[['Annual Income (k$)', 'Spending Score (1-100)']]
+
+# Display selected data
+print(X.head())
+
+# Check missing values
+print(X.isnull().sum())
